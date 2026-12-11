@@ -33,7 +33,7 @@ function ApplicationCard({ item }) {
       />
 
       {shadow && (
-        <span className="absolute h-[8.7em]" style={{ left: em(shadow.l), top: em(shadow.t), width: em(shadow.w) }}>
+        <span className="absolute" style={{ left: em(shadow.l), top: em(shadow.t), width: em(shadow.w), height: em(shadow.h ?? 8.7) }}>
           <img src={shadow.src} alt="" className="absolute block" style={shadowBox(shadow.inset)} />
         </span>
       )}

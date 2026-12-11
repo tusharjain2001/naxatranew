@@ -164,20 +164,22 @@ export const commitment = {
  * the same numbers drive the 0.41x mobile card.
  *   tile: grey backdrop, photo: product box + crop, shadow: floor ellipse under the vehicle.
  */
+// Card order follows Figma (node 15421-31694, Dec 2026): Drone, Agriculture, Cleaning, 3 Wheelers, 2 Wheelers.
 export const applications = [
   {
-    label: '2 Wheelers',
-    href: '/industry/2-wheeler',
-    font: 'font-inter',
-    photo: { alt: 'Electric scooter', src: a('app-2wheeler.webp'), l: 38.9, t: 33.42, w: 276.478, h: 250.377, crop: { w: 101.29, h: 148.67, l: -1.22, t: -19.07 } },
-    shadow: { src: a('shadow-sm.svg'), l: 60.17, t: 262.53, w: 213.642, inset: '-111.11% -4.52%' },
+    label: 'Drone',
+    href: '/industry/drone',
+    font: 'font-geist',
+    photo: { alt: 'Drone', src: a('app-drone.webp'), l: 1.26, t: 16.02, w: 330.187, h: 315.006, crop: { w: 104.02, h: 145.38, l: -1.72, t: -24.2 } },
   },
   {
-    label: '3 Wheelers & L5',
-    href: '/industry/3-wheeler',
-    font: 'font-inter',
-    photo: { alt: 'Electric auto-rickshaw', src: a('app-3wheeler.webp'), l: 7.61, t: -7.18, w: 308.379, h: 274.545, crop: { w: 100, h: 149.88, l: 0, t: -7.82 } },
-    shadow: { src: a('shadow-lg.svg'), l: 42.41, t: 262.53, w: 238.777, inset: '-111.11% -4.05%' },
+    label: 'Agriculture',
+    href: '/industry/agriculture',
+    font: 'font-geist',
+    // Figma "image 651": the 1224x1285 tiller photo filling a 269x271 box (cover, centred).
+    photo: { alt: 'Electric power tiller', src: a('app-agriculture-tiller.webp'), l: 31.4, t: 22.4, w: 269, h: 271, crop: { w: 100, h: 104.21, l: 0, t: -2.1 } },
+    // Figma "Ellipse 8248": 113x9, blur 2, under the tiller's wheel.
+    shadow: { src: a('shadow-agri.svg'), l: 55.4, t: 277, w: 113, h: 9, inset: '-44.44% -3.54%' },
   },
   {
     label: 'Cleaning',
@@ -187,17 +189,18 @@ export const applications = [
     shadow: { src: a('shadow-lg.svg'), l: 46.89, t: 257.7, w: 238.777, inset: '-111.11% -4.05%' },
   },
   {
-    label: 'Agriculture',
-    href: '/industry/agriculture',
-    font: 'font-geist',
-    photo: { alt: 'Electric tractor', src: a('app-agriculture.webp'), l: 18.69, t: 26, w: 281.537, h: 265.631, crop: { w: 103.39, h: 146.11, l: -3.57, t: -15.43 } },
-    shadow: { src: a('shadow-lg.svg'), l: 46.53, t: 253.83, w: 238.777, inset: '-111.11% -4.05%' },
+    label: '3 Wheelers & L5',
+    href: '/industry/3-wheeler',
+    font: 'font-inter',
+    photo: { alt: 'Electric auto-rickshaw', src: a('app-3wheeler.webp'), l: 7.61, t: -7.18, w: 308.379, h: 274.545, crop: { w: 100, h: 149.88, l: 0, t: -7.82 } },
+    shadow: { src: a('shadow-lg.svg'), l: 42.41, t: 262.53, w: 238.777, inset: '-111.11% -4.05%' },
   },
   {
-    label: 'Drone',
-    href: '/industry/drone',
-    font: 'font-geist',
-    photo: { alt: 'Drone', src: a('app-drone.webp'), l: 1.26, t: 16.02, w: 330.187, h: 315.006, crop: { w: 104.02, h: 145.38, l: -1.72, t: -24.2 } },
+    label: '2 Wheelers',
+    href: '/industry/2-wheeler',
+    font: 'font-inter',
+    photo: { alt: 'Electric scooter', src: a('app-2wheeler.webp'), l: 38.9, t: 33.42, w: 276.478, h: 250.377, crop: { w: 101.29, h: 148.67, l: -1.22, t: -19.07 } },
+    shadow: { src: a('shadow-sm.svg'), l: 60.17, t: 262.53, w: 213.642, inset: '-111.11% -4.52%' },
   },
 ]
 
