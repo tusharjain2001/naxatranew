@@ -1,4 +1,4 @@
-import { site } from '../data/seo'
+import { site, descriptions } from '../data/seo'
 import { footer } from '../data/home'
 import { founders, investors } from '../data/about'
 import { productBySlug } from '../routes'
@@ -60,7 +60,7 @@ function product(family, path) {
     name: family.name,
     url: abs(path),
     image: abs(first.hero),
-    description: first.subtitle ?? undefined,
+    description: descriptions[path] ?? first.subtitle ?? undefined,
     brand: { '@type': 'Brand', name: family.brand === 'Antarix' ? 'Antarix' : site.name },
     manufacturer: orgRef,
     category: first.spec.find((row) => row.label === 'Motor type')?.value,
