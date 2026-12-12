@@ -5,8 +5,8 @@ import { productBySlug } from '../routes'
 import { productDetail } from '../data/products/details'
 
 // schema.org markup (JSON-LD) for the pre-rendered pages: Organization on Home and About, LocalBusiness for
-// each office on Contact, Product on each product page, and a BreadcrumbList on every page but Home. Every fact here is already shown on the site; motor
-// figures are left out because several are still placeholders in data/products/details.js.
+// each office on Contact, Product (or ProductGroup with one Product per variant) on each product page, and a
+// BreadcrumbList on every page but Home. Every fact here is already shown on the site.
 
 const abs = (path) => new URL(path, site.url).href
 const home = `${site.url}/`
@@ -50,11 +50,13 @@ function offices() {
   }))
 }
 
+// A variant's VIEW SPECIFICATIONS sheet, row for row.
+const specs = (variant) => variant.spec.map((row) => ({ '@type': 'PropertyValue', name: row.label, value: row.value }))
+
 function product(family, path) {
   const { variants } = productDetail(family.slug)
   const first = variants[0]
-  return {
-    '@type': 'Product',
+  const shared = {
     name: family.name,
     url: abs(path),
     image: abs(first.hero),
@@ -62,8 +64,21 @@ function product(family, path) {
     brand: { '@type': 'Brand', name: family.brand === 'Antarix' ? 'Antarix' : site.name },
     manufacturer: orgRef,
     category: first.spec.find((row) => row.label === 'Motor type')?.value,
-    // The variant codes shown in each RF page's Choose The Variant panel.
-    model: family.series === 'RF' ? variants.map((variant) => variant.code) : undefined,
+  }
+  // RF codes are shown on the page (Choose The Variant panel, hero subtitle); other families' codes are not.
+  const model = (variant) => (family.series === 'RF' ? variant.code : undefined)
+  if (variants.length === 1) return { '@type': 'Product', ...shared, model: model(first), additionalProperty: specs(first) }
+  return {
+    '@type': 'ProductGroup',
+    ...shared,
+    productGroupID: family.slug,
+    hasVariant: variants.map((variant) => ({
+      '@type': 'Product',
+      name: variant.code,
+      image: abs(variant.hero),
+      model: model(variant),
+      additionalProperty: specs(variant),
+    })),
   }
 }
 

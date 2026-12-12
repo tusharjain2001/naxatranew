@@ -6,9 +6,8 @@
 // VIEW SPECIFICATIONS modal (14394-2056) — motor type / rated+peak power / torque / speed / efficiency /
 // cooling / IP / insulation / communication / sensor / mass, plus Salient Features + Applications.
 //
-// NOTE (flagged to god): figures for RF15/60 and for rf22/rf33/rf55/rf66/pt500 are reasonable placeholders
-// ordered off the listing specs — Tushar's datasheets replace them. RF15 (2 variants) demonstrates the
-// Choose-The-Variant swap; single-variant families hide that panel.
+// Figures are the final datasheet values. Multi-variant families show the Choose-The-Variant panel;
+// single-variant families hide it.
 const RF = '/assets/products/rf15/'
 const A = (f) => `${RF}apps/${f}`
 const PT = '/assets/products/pt500/'
@@ -144,8 +143,7 @@ function mkDetail(slug, breadcrumb, variants, opts = {}) {
 }
 
 export const detailBySlug = {
-  // RF 15 (Figma board 14394-2054): /42 and /60. Figma shows them identical except efficiency
-  // (/42 >94%, /60 >92%) — flagged for Tushar as likely placeholder duplication.
+  // RF 15 (Figma board 14394-2054): /42 and /60.
   rf15: mkDetail('rf15', 'Product/ RF Series/ RF 15', [
     mkVariant('RF 15/42', { hero: RF + 'hero.webp', thumb: STD_THUMB, voltage: '48 V / 72 V', power: '1.5 kW', torque: '6.5 Nm', peakPower: '3 kW', peakTorque: '31.5 Nm (48V) / 36.4 Nm (72V)', peakSpeed: '5000 RPM', efficiency: '>93% (48V) / >94% (72V)', mass: '6.5 Kg', cooling: 'Air Cooled', sensor: 'ENC (hall signals)' }),
     mkVariant('RF 15/60', { hero: RF + 'hero.webp', thumb: STD_THUMB, voltage: '48 V / 72 V', power: '1.5 kW', torque: '6.5 Nm', peakTorque: '48 Nm (48V) / 54.5 Nm (72V)', peakSpeed: '4000 RPM (48V) / 5000 RPM (72V)', efficiency: '>94%', mass: '7.5 Kg', peakPower: '3 kW', cooling: 'Air Cooled', sensor: 'ENC (hall signals)' }),
@@ -156,8 +154,7 @@ export const detailBySlug = {
     gallery: [RF + 'hero.webp', RF + 'back.webp'],
     heroClass: 'xl:top-168 xl:left-229 xl:h-603 xl:w-775',
   }),
-  // RF 22 (Figma board 14394-2055): three variants /42, /60, /86. Figma shows near-identical specs
-  // across all three (only efficiency differs) — flagged for Tushar as likely placeholder duplication.
+  // RF 22 (Figma board 14394-2055): three variants /42, /60, /86.
   // /86 uses its OWN distinct-housing render (Figma node 14342:11384, exported with the studio-backdrop
   // layer excluded → clean cut-out); /42 & /60 share the standard render. Own technical sketch used.
   rf22: mkDetail('rf22', 'Product/ RF Series/ RF 22', [
