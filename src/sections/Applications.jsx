@@ -65,7 +65,7 @@ export default function Applications() {
           Designed to serve all industries.
         </p>
         <p className="text-12 leading-24 tracking-display uppercase xl:hidden">
-          Find us and our manufacturing unit in
+          Find us and our manufacturing unit in{' '}
           <br />
           <span className="text-primary">Ahmedabad, India</span>
         </p>

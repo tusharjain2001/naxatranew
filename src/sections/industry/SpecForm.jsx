@@ -78,7 +78,7 @@ export default function SpecForm({ applications, title = specForm.title, text = 
         <div className={`flex flex-col gap-[calc(var(--spacing)*10.686)] ${layout.copy}`}>
           <h2 className={`w-313 text-32 leading-[calc(var(--spacing)*35.62)] capitalize xl:text-64 ${layout.title}`}>
             {title[0]}
-            {centered && ' '}
+            {' '}
             <br className={centered ? 'xl:hidden' : ''} />
             {title[1]}
           </h2>

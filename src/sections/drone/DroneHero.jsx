@@ -15,7 +15,7 @@ export default function DroneHero({ hero }) {
         <h1 className="text-36 leading-36 xl:h-191 xl:text-88 xl:leading-96 xl:tracking-display">
           {hero.title.map((line) => (
             <span key={line} className="block">
-              {line}
+              {line}{' '}
             </span>
           ))}
         </h1>

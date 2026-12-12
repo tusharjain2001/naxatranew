@@ -10,7 +10,7 @@ export default function MediaKitDownload() {
         <h2 className="w-full text-40 leading-48 tracking-display capitalize xl:w-auto xl:min-w-0 xl:flex-1 xl:text-72 xl:leading-88">
           {mediaKitDownload.title.map((line) => (
             <span key={line} className="block">
-              {line}
+              {line}{' '}
             </span>
           ))}
         </h2>

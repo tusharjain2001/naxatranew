@@ -19,7 +19,7 @@ export default function Legal({ page }) {
         {page.sections.map((section, i) => (
           <section key={section.title} className="flex flex-col gap-8 xl:gap-16">
             <h2 className="flex gap-8 text-22 leading-28 tracking-[-0.02em] text-black capitalize xl:h-48 xl:items-center xl:gap-16 xl:text-32 xl:leading-none">
-              <span className="shrink-0 xl:w-56">{String(i + 1).padStart(2, '0')}.</span>
+              <span className="shrink-0 xl:w-56">{String(i + 1).padStart(2, '0')}.</span>{' '}
               {section.title}
             </h2>
             <div className="text-14 leading-20 font-light text-grey xl:text-24 xl:leading-32">

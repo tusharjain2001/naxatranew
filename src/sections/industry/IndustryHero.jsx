@@ -63,7 +63,7 @@ function Lines({ lines, className }) {
     <span className={className}>
       {lines.map((line, i) => (
         <span key={line}>
-          {i > 0 && <br />}
+          {i > 0 && <>{' '}<br /></>}
           {line}
         </span>
       ))}
@@ -94,12 +94,12 @@ export default function IndustryHero({ hero }) {
                   <Lines lines={hero.mobile.title} className="normal-case xl:hidden" />
                 ) : (
                   <span className="normal-case xl:hidden">{hero.mobile.title}</span>
-                )}
+                )}{' '}
                 <Lines lines={hero.desktopTitle ?? hero.title} className="hidden xl:inline" />
               </>
             ) : (
               <>
-                <Lines lines={hero.title} className={hero.desktopTitle ? 'xl:hidden' : ''} />
+                <Lines lines={hero.title} className={hero.desktopTitle ? 'xl:hidden' : ''} />{' '}
                 {hero.desktopTitle && <Lines lines={hero.desktopTitle} className="hidden xl:inline" />}
               </>
             )}
@@ -107,7 +107,7 @@ export default function IndustryHero({ hero }) {
           <p className={`text-20 leading-28 capitalize xl:text-24 xl:leading-32 ${hero.subtitleClass ?? 'xl:w-448'}`}>
             {hero.subtitle.map((line) => (
               <span key={line} className="block">
-                {line}
+                {line}{' '}
               </span>
             ))}
           </p>

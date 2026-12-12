@@ -118,6 +118,7 @@ export default function DetailHero({ family, detail, variant, onSelectVariant, o
             <div className="relative mt-20 h-293">
               <img
                 key={mainSrc + '-mhero1'}
+                fetchPriority="high"
                 src={mainSrc}
                 alt={family.name}
                 className={`absolute max-w-none animate-[fade-in_0.3s_ease-out] object-contain ${detail.mobile.hero ?? 'top-0 -left-6 h-293 w-361'}`}
@@ -222,7 +223,7 @@ export default function DetailHero({ family, detail, variant, onSelectVariant, o
                 </button>
               </span>
             </div>
-            <img key={mainSrc + '-mhero'} src={mainSrc} alt={family.name} className="h-300 min-w-0 flex-1 animate-[fade-in_0.3s_ease-out] object-contain" />
+            <img key={mainSrc + '-mhero'} src={mainSrc} fetchPriority="high" alt={family.name} className="h-300 min-w-0 flex-1 animate-[fade-in_0.3s_ease-out] object-contain" />
           </div>
         )}
 
@@ -243,6 +244,7 @@ export default function DetailHero({ family, detail, variant, onSelectVariant, o
         {/* Hero render (centred behind the copy; per-detail position via detail.heroClass) */}
         <img
           key={mainSrc + '-hero'}
+          fetchPriority="high"
           src={mainSrc}
           alt={family.name}
           className={`animate-[fade-in_0.3s_ease-out] object-contain xl:absolute ${variant.heroClass ?? detail.heroClass ?? 'xl:top-150 xl:left-260 xl:h-560 xl:w-720'}`}

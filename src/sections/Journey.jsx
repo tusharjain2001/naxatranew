@@ -158,7 +158,7 @@ export default function Journey({ spacing = 'py-56 xl:pt-92 xl:pb-92' }) {
           title="Our Journey So Far"
           mobileTitle={
             <>
-              Our Journey
+              Our Journey{' '}
               <br />
               So Far
             </>

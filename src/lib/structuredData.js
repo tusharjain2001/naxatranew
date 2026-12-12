@@ -5,7 +5,7 @@ import { productBySlug } from '../routes'
 import { productDetail } from '../data/products/details'
 
 // schema.org markup (JSON-LD) for the pre-rendered pages: Organization on Home and About, LocalBusiness for
-// each office on Contact, Product on each product page. Every fact here is already shown on the site; motor
+// each office on Contact, Product on each product page, and a BreadcrumbList on every page but Home. Every fact here is already shown on the site; motor
 // figures are left out because several are still placeholders in data/products/details.js.
 
 const abs = (path) => new URL(path, site.url).href
@@ -67,13 +67,26 @@ function product(family, path) {
   }
 }
 
-// The JSON-LD graph for a page, or null when the page has none. `siteDescription` is the site-wide meta
-// description from index.html, used as the company description.
-export function structuredData(path, siteDescription) {
-  let graph = null
+// Home > (Products >) this page. A page's name is its title without the site name; a product page uses the
+// product's name, as its on-page breadcrumb does.
+function breadcrumbs(path, title) {
+  const family = productBySlug[path]
+  const name = family ? family.name : path === '/products' ? 'Products' : title.replace(/\s*\|\s*Naxatra Labs$/, '')
+  const trail = [['Home', '/'], ...(family ? [['Products', '/products']] : []), [name, path]]
+  return {
+    '@type': 'BreadcrumbList',
+    itemListElement: trail.map(([itemName, itemPath], i) => ({ '@type': 'ListItem', position: i + 1, name: itemName, item: abs(itemPath) })),
+  }
+}
+
+// The JSON-LD graph for a page. `siteDescription` is the site-wide meta description from index.html, used as
+// the company description; `title` is the page's title.
+export function structuredData(path, siteDescription, title) {
+  let graph = []
   if (path === '/') graph = [{ '@type': 'WebSite', '@id': `${site.url}/#website`, name: site.name, url: home, publisher: orgRef }, organization(siteDescription)]
   else if (path === '/about') graph = [organization(siteDescription)]
   else if (path === '/contact') graph = offices()
   else if (productBySlug[path]) graph = [product(productBySlug[path], path)]
-  return graph && { '@context': 'https://schema.org', '@graph': graph }
+  if (path !== '/') graph.push(breadcrumbs(path, title))
+  return { '@context': 'https://schema.org', '@graph': graph }
 }

@@ -23,7 +23,7 @@ export default function SectionHeader({
         <h2 className="text-32 leading-36 tracking-display xl:text-64 xl:leading-80">
           {mobileTitle ? (
             <>
-              <span className="xl:hidden">{mobileTitle}</span>
+              <span className="xl:hidden">{mobileTitle}</span>{' '}
               <span className="hidden xl:inline">{title}</span>
             </>
           ) : (

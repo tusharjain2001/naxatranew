@@ -39,10 +39,10 @@ export default function ApplyForm({ role, onRoleChange }) {
         {/* The heading breaks after its first sentence; the 532px desktop width puts "To You." on a third line. */}
         <h2 className="text-32 leading-[calc(var(--spacing)*35.6)] tracking-display capitalize xl:w-532 xl:text-64 xl:leading-80">
           <span className="xl:hidden">
-            {applyForm.mobileTitle[0]}
+            {applyForm.mobileTitle[0]}{' '}
             <br />
             {applyForm.mobileTitle[1]}
-          </span>
+          </span>{' '}
           <span className="hidden xl:inline">
             {applyForm.title.split('. ')[0]}. <br />
             {applyForm.title.split('. ')[1]}

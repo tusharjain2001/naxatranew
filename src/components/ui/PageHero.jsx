@@ -49,7 +49,7 @@ export default function PageHero({
           <h1 className={`xl:text-88 xl:leading-96 ${mobile?.title ?? 'text-32 leading-36'} ${titleClass}`}>
             {Array.isArray(title) ? (
               <>
-                {title[0]}
+                {title[0]}{' '}
                 <br />
                 {title[1]}
               </>

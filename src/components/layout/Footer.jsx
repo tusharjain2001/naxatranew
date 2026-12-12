@@ -28,7 +28,7 @@ function OfficeMapLink({ office }) {
     <a href={office.map} target="_blank" rel="noopener noreferrer" className="block font-light hover:underline">
       {office.lines.map((line) => (
         <span key={line} className="block">
-          {line}
+          {line}{' '}
         </span>
       ))}
     </a>
@@ -88,7 +88,7 @@ function Newsletter({ mobile = false }) {
       >
         {footer.newsletter.text.map((line) => (
           <span key={line} className="block">
-            {line}
+            {line}{' '}
           </span>
         ))}
       </p>

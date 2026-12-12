@@ -25,7 +25,7 @@ export default function MediaKitHero() {
             <h1 className="text-40 leading-40 capitalize xl:text-88 xl:leading-96">
               {mediaKitHero.title.map((line) => (
                 <span key={line} className="block">
-                  {line}
+                  {line}{' '}
                 </span>
               ))}
             </h1>

@@ -22,7 +22,7 @@ export default function Goal() {
           <h2 className="text-32 leading-36 tracking-display capitalize xl:w-821 xl:text-64 xl:leading-72">{goal.title}</h2>
           <p className="flex h-47 flex-col justify-center text-14 leading-17 xl:h-[calc(var(--spacing)*90.315)] xl:w-[calc(var(--spacing)*415.624)] xl:text-21 xl:leading-[calc(var(--spacing)*29.585)]">
             <span>
-              {goal.text[0]}
+              {goal.text[0]}{' '}
               <br />
               {goal.text[1]}
             </span>

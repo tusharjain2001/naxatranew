@@ -1,7 +1,7 @@
 import { useEffect } from 'react'
 import Navbar from './components/layout/Navbar'
 import Footer from './components/layout/Footer'
-import Home from './pages/Home'
+import NotFound from './pages/NotFound'
 import Industry from './pages/Industry'
 import ProductDetail from './pages/ProductDetail'
 import Legal from './pages/Legal'
@@ -14,7 +14,8 @@ export default function App() {
   const industry = industryBySlug[path]
   const product = productBySlug[path]
   const legal = legalByPath[path]
-  const Page = pages[path] ?? Home
+  // Addresses the site doesn't serve get the 404 page (the server also answers them with status 404).
+  const Page = pages[path] ?? NotFound
 
   // Links such as /#products arrive from another page before the section exists; scroll once it renders.
   useEffect(() => {

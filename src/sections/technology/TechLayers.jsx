@@ -54,7 +54,7 @@ export default function TechLayers({ data }) {
       <h2 className="text-32 leading-40 tracking-display capitalize xl:w-610 xl:shrink-0 xl:text-64 xl:leading-80">
         {data.title.map((line) => (
           <span key={line} className="block">
-            {line}
+            {line}{' '}
           </span>
         ))}
       </h2>

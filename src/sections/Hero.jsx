@@ -83,7 +83,7 @@ export default function Hero() {
                 <h2 className={`w-1391 text-88 leading-96 font-normal tracking-display ${slide.titleClass ?? ''}`}>
                   {slide.title.map((line) => (
                     <span key={line} className="block">
-                      {line}
+                      {line}{' '}
                     </span>
                   ))}
                 </h2>
@@ -91,7 +91,7 @@ export default function Hero() {
                   <p className={`text-32 leading-44 tracking-display capitalize ${slide.subtitleClass ?? ''}`}>
                     {slide.subtitle.map((line) => (
                       <span key={line} className="block">
-                        {line}
+                        {line}{' '}
                       </span>
                     ))}
                   </p>
@@ -109,7 +109,7 @@ export default function Hero() {
                   {slide.mobileLines
                     ? slide.title.map((line) => (
                         <span key={line} className="block">
-                          {line}
+                          {line}{' '}
                         </span>
                       ))
                     : slide.title.join(' ')}

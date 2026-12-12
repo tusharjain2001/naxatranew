@@ -43,7 +43,7 @@ export default function Pulse({ data }) {
           {data.eyebrow}
         </p>
         <h2 className="absolute top-34 left-68 w-269 text-24 leading-28 capitalize xl:top-212 xl:left-1/2 xl:w-948 xl:-translate-x-1/2 xl:text-64 xl:leading-72">
-          <span className="block text-grey">{data.title[0]}</span>
+          <span className="block text-grey">{data.title[0]}</span>{' '}
           <span className="block">{data.title[1]}</span>
         </h2>
         <p className="absolute top-239 left-51 w-319 text-10 leading-15 text-grey xl:top-534 xl:left-[calc(50%+var(--spacing)*0.5)] xl:w-893 xl:-translate-x-1/2 xl:text-24 xl:leading-32 xl:text-black">

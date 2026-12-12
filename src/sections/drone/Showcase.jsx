@@ -24,7 +24,7 @@ function Row({ row }) {
           <p className="text-14 leading-20 xl:text-28 xl:leading-36">
             {row.caption.map((line) => (
               <span key={line} className="block">
-                {line}
+                {line}{' '}
               </span>
             ))}
           </p>
@@ -40,7 +40,7 @@ function Row({ row }) {
           <h2 className={`text-24 leading-32 xl:w-667 xl:text-48 xl:leading-56 ${row.mobile.title ?? ''}`}>
             {row.title.map((line) => (
               <span key={line} className="block">
-                {line}
+                {line}{' '}
               </span>
             ))}
           </h2>

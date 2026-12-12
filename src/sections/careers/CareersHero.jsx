@@ -22,7 +22,7 @@ export default function CareersHero() {
           <h1 className="text-40 leading-48 xl:text-80 xl:leading-96">
             {careersHero.title.map((line) => (
               <span key={line} className="block">
-                {line}
+                {line}{' '}
               </span>
             ))}
           </h1>

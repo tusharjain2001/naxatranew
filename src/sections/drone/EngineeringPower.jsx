@@ -8,7 +8,7 @@ export default function EngineeringPower({ data }) {
       </picture>
       <div className="relative mx-auto h-full max-w-1920 capitalize">
         <h2 className="absolute top-43 left-14 w-372 text-24 leading-[calc(var(--spacing)*31.304)] xl:top-105 xl:left-128 xl:w-592 xl:text-88 xl:leading-96">
-          Engineering
+          Engineering{' '}
           <br />
           <span className="text-[#767676]">the power</span>
         </h2>
