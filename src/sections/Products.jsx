@@ -64,10 +64,10 @@ export default function Products() {
             className="group relative h-[calc(var(--spacing)*478.609)] w-[calc(var(--spacing)*416.539)] shrink-0 overflow-hidden rounded-[calc(var(--spacing)*8.974)]"
           >
             {/* Resting backdrop: the plain card from Figma. */}
-            <img src="/assets/product-bg.png" alt="" loading="lazy" className="absolute inset-0 size-full object-cover opacity-45" />
+            <img src="/assets/product-bg.webp" alt="" loading="lazy" className="absolute inset-0 size-full object-cover opacity-45" />
             {/* Hover backdrop: the highlighted first card from Figma, faded in on hover or keyboard focus. */}
             <div className="absolute inset-0 overflow-hidden opacity-0 transition-opacity duration-500 ease-out group-hover:opacity-50 group-focus-visible:opacity-50">
-              <img src="/assets/product-bg.png" alt="" loading="lazy" className="absolute inset-0 size-full object-cover" />
+              <img src="/assets/product-bg.webp" alt="" loading="lazy" className="absolute inset-0 size-full object-cover" />
               <span className="absolute inset-0 bg-[linear-gradient(180deg,#bcc0c3_0%,rgba(221,225,229,0)_26.63%,rgba(221,225,229,0.41)_80.36%,#bcc0c3_100%)]" />
             </div>
             <h3 className="absolute top-[calc(var(--spacing)*14.96)] left-1/2 -translate-x-1/2 text-[length:calc(var(--spacing)*26.922)] leading-[calc(var(--spacing)*102.972)] whitespace-nowrap uppercase">
@@ -88,8 +88,8 @@ export default function Products() {
       <div className="flex flex-col gap-16 px-16 xl:hidden">
         {products.map((product) => (
           <a key={product.href} href={product.href} className="group relative h-160 w-full">
-            <img src="/assets/m/product-bg2.png" alt="" loading="lazy" className="absolute inset-0 size-full rounded-4-4 object-cover opacity-40" />
-            <img src="/assets/product-bg.png" alt="" loading="lazy" className="absolute inset-0 size-full rounded-4-4 object-cover opacity-45" />
+            <img src="/assets/m/product-bg2.webp" alt="" loading="lazy" className="absolute inset-0 size-full rounded-4-4 object-cover opacity-40" />
+            <img src="/assets/product-bg.webp" alt="" loading="lazy" className="absolute inset-0 size-full rounded-4-4 object-cover opacity-45" />
             <Motor image={product.mobile} alt={motorAlt(product)} anchor="right" frameWidth={370} />
             <div className="absolute top-1/2 left-29 flex w-151 -translate-y-1/2 flex-col">
               <h3 className="flex h-21 items-center text-14 leading-16 whitespace-nowrap uppercase">

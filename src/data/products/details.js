@@ -39,14 +39,14 @@ const PEAK_TORQUE = {
 
 // Shared application tiles (only RF15's tile renders were provided; reused across families).
 const APPS = [
-  { label: 'Scooters', image: A('scooter.png') },
-  { label: 'Bikes', image: A('bikes.png') },
-  { label: 'Sweepers', image: A('sweeper.png') },
-  { label: 'Agri-bot', image: A('agribot.png') },
-  { label: 'Power Weeder', image: A('powerweeder.png') },
-  { label: 'Loader Vehicle', image: A('loader.png') },
-  { label: 'Forklift', image: A('forklift.png') },
-  { label: 'E-Rickshaw', image: A('erickshaw.png') },
+  { label: 'Scooters', image: A('scooter.webp') },
+  { label: 'Bikes', image: A('bikes.webp') },
+  { label: 'Sweepers', image: A('sweeper.webp') },
+  { label: 'Agri-bot', image: A('agribot.webp') },
+  { label: 'Power Weeder', image: A('powerweeder.webp') },
+  { label: 'Loader Vehicle', image: A('loader.webp') },
+  { label: 'Forklift', image: A('forklift.webp') },
+  { label: 'E-Rickshaw', image: A('erickshaw.webp') },
 ]
 
 // RF 55 / RF 66 artboards list only these six applications (no Bikes / E-Rickshaw). The two boards
@@ -54,15 +54,15 @@ const APPS = [
 const APPS6 = [APPS[0], APPS[2], APPS[3], APPS[4], APPS[6], APPS[5]] // RF 66 order
 const APPS6_RF55 = [APPS[0], APPS[2], APPS[3], APPS[4], APPS[5], APPS[6]] // RF 55 order (Loader before Forklift)
 
-const sketch = [RF + 'sketch-front.png', RF + 'sketch-side.png']
-const gallery = [RF + 'hero.png', RF + 'hero.png'] // mobile fallback gallery (mobile is untouched this pass)
+const sketch = [RF + 'sketch-front.webp', RF + 'sketch-side.webp']
+const gallery = [RF + 'hero.webp', RF + 'hero.webp'] // mobile fallback gallery (mobile is untouched this pass)
 
 // DESKTOP per-slot renders, exported PLACED from Figma so each carries its own baked orientation
 // (the same asset is placed at a different scaleY/rotate per slot). The View-In-Motion thumbs (vim) and
 // the variant-panel thumb are the standard "49bc91be" motor across all RF families except RF 66 (which
 // uses its own squat renders), so rf15/22/33/55 share these; see per-family wiring below.
-const STD_VIM = [RF + 'vim-1.png', RF + 'vim-2.png'] // thumb1 = hero orientation, thumb2 = distinct (rotate -37.37 + overlay)
-const STD_THUMB = RF + 'thumb.png' // variant-panel thumbnail, baked at scaleY(-1) rotate(180)
+const STD_VIM = [RF + 'vim-1.webp', RF + 'vim-2.webp'] // thumb1 = hero orientation, thumb2 = distinct (rotate -37.37 + overlay)
+const STD_THUMB = RF + 'thumb.webp' // variant-panel thumbnail, baked at scaleY(-1) rotate(180)
 
 // Per-voltage figures ("4000 RPM (48V) / 5000 RPM (72V)") are spelled out in the spec pop-up; the small boxes of the
 // technical table show them as "4000 / 5000 RPM" (or ">93% / >94%"), in the same 48 V / 72 V order as the Voltage box.
@@ -147,13 +147,13 @@ export const detailBySlug = {
   // RF 15 (Figma board 14394-2054): /42 and /60. Figma shows them identical except efficiency
   // (/42 >94%, /60 >92%) — flagged for Tushar as likely placeholder duplication.
   rf15: mkDetail('rf15', 'Product/ RF Series/ RF 15', [
-    mkVariant('RF 15/42', { hero: RF + 'hero.png', thumb: STD_THUMB, voltage: '48 V / 72 V', power: '1.5 kW', torque: '6.5 Nm', peakPower: '3 kW', peakTorque: '31.5 Nm (48V) / 36.4 Nm (72V)', peakSpeed: '5000 RPM', efficiency: '>93% (48V) / >94% (72V)', mass: '6.5 Kg', cooling: 'Air Cooled', sensor: 'ENC (hall signals)' }),
-    mkVariant('RF 15/60', { hero: RF + 'hero.png', thumb: STD_THUMB, voltage: '48 V / 72 V', power: '1.5 kW', torque: '6.5 Nm', peakTorque: '48 Nm (48V) / 54.5 Nm (72V)', peakSpeed: '4000 RPM (48V) / 5000 RPM (72V)', efficiency: '>94%', mass: '7.5 Kg', peakPower: '3 kW', cooling: 'Air Cooled', sensor: 'ENC (hall signals)' }),
+    mkVariant('RF 15/42', { hero: RF + 'hero.webp', thumb: STD_THUMB, voltage: '48 V / 72 V', power: '1.5 kW', torque: '6.5 Nm', peakPower: '3 kW', peakTorque: '31.5 Nm (48V) / 36.4 Nm (72V)', peakSpeed: '5000 RPM', efficiency: '>93% (48V) / >94% (72V)', mass: '6.5 Kg', cooling: 'Air Cooled', sensor: 'ENC (hall signals)' }),
+    mkVariant('RF 15/60', { hero: RF + 'hero.webp', thumb: STD_THUMB, voltage: '48 V / 72 V', power: '1.5 kW', torque: '6.5 Nm', peakTorque: '48 Nm (48V) / 54.5 Nm (72V)', peakSpeed: '4000 RPM (48V) / 5000 RPM (72V)', efficiency: '>94%', mass: '7.5 Kg', peakPower: '3 kW', cooling: 'Air Cooled', sensor: 'ENC (hall signals)' }),
   // Hero render sized and placed to the RF 15/42 artboard (node 14626-22478).
   ], {
     // Second gallery view is the client's high-res back render (Figma 14832:1424 / 14832:1426), on desktop and phone.
-    vim: [RF + 'vim-1.png', RF + 'back.png'],
-    gallery: [RF + 'hero.png', RF + 'back.png'],
+    vim: [RF + 'vim-1.webp', RF + 'back.webp'],
+    gallery: [RF + 'hero.webp', RF + 'back.webp'],
     heroClass: 'xl:top-168 xl:left-229 xl:h-603 xl:w-775',
   }),
   // RF 22 (Figma board 14394-2055): three variants /42, /60, /86. Figma shows near-identical specs
@@ -161,68 +161,68 @@ export const detailBySlug = {
   // /86 uses its OWN distinct-housing render (Figma node 14342:11384, exported with the studio-backdrop
   // layer excluded → clean cut-out); /42 & /60 share the standard render. Own technical sketch used.
   rf22: mkDetail('rf22', 'Product/ RF Series/ RF 22', [
-    mkVariant('RF 22/42', { hero: RF22 + 'hero.png', heroClass: 'xl:left-[calc(var(--spacing)*308.7)] xl:top-[calc(var(--spacing)*168.7)] xl:w-[calc(var(--spacing)*618)] xl:h-[calc(var(--spacing)*601.4)]', mobileHeroClass: 'left-[calc(var(--spacing)*65.9)] top-[calc(var(--spacing)*139)] w-[calc(var(--spacing)*368.6)] h-[calc(var(--spacing)*358.6)]', vim: [RF22 + 'g42-1.png', RF22 + 'g42-2b.png'], mvim: [RF22 + 'mg42-1.png', RF22 + 'mg42-2b.png'], mthumb: RF22 + 'mthumb-42.jpg', vimFull: [null, RF + 'back.png'], thumb: STD_THUMB, voltage: '48 V / 72 V', power: '2.2 kW', torque: '9.5 Nm', peakSpeed: '5000 RPM', efficiency: '>92%', mass: '6.5 Kg', peakPower: '3.5 kW (48V) / 4 kW (72V)', peakTorque: '31.5 Nm (48V) / 36.5 Nm (72V)', cooling: 'Air Cooled', sensor: 'ENC (hall signals)' }),
-    mkVariant('RF 22/60', { hero: RF22 + 'hero.png', heroClass: 'xl:left-[calc(var(--spacing)*308.7)] xl:top-[calc(var(--spacing)*168.7)] xl:w-[calc(var(--spacing)*618)] xl:h-[calc(var(--spacing)*601.4)]', mobileHeroClass: 'left-[calc(var(--spacing)*65.9)] top-[calc(var(--spacing)*139)] w-[calc(var(--spacing)*368.6)] h-[calc(var(--spacing)*358.6)]', vim: [RF22 + 'g60-1.png', RF22 + 'g60-2b.png'], mvim: [RF22 + 'mg60-1.png', RF22 + 'mg60-2b.png'], mthumb: RF22 + 'mthumb-60.jpg', vimFull: [null, RF + 'back.png'], thumb: STD_THUMB, voltage: '48 V / 72 V', power: '2.2 kW', torque: '9.5 Nm', peakSpeed: '4000 RPM (48V) / 5000 RPM (72V)', peakTorque: '48 Nm (48V) / 54.5 Nm (72V)', efficiency: '>92%', mass: '7.7 Kg', peakPower: '4 kW', cooling: 'Air Cooled', sensor: 'ENC (hall signals)' }),
-    mkVariant('RF 22/86', { hero: RF22 + 'hero-86.png', heroClass: 'xl:left-[calc(var(--spacing)*222.5)] xl:top-[calc(var(--spacing)*40.5)] xl:w-[calc(var(--spacing)*850)] xl:h-[calc(var(--spacing)*840)]', mobileHeroClass: 'left-[calc(var(--spacing)*28.7)] top-[calc(var(--spacing)*93.4)] w-[calc(var(--spacing)*446.3)] h-[calc(var(--spacing)*441)]', vim: [RF22 + 'g86-1.png', RF22 + 'g86-2b.png'], mvim: [RF22 + 'mg86-1.png', RF22 + 'mg86-2b.png'], mthumb: RF22 + 'mthumb-86.jpg', vimFull: [null, RF22 + 'back-86.png'], thumb: RF22 + 'thumb-86.png', voltage: '48 V / 72 V', power: '2.2 kW', torque: '9.5 Nm', peakSpeed: '5000 RPM', efficiency: '>93% (48V) / >94% (72V)', mass: '10.5 Kg', peakPower: '4 kW', cooling: 'Air Cooled', sensor: 'ENC (hall signals)', peakTorque: '44.5 Nm (48V) / 69 Nm (72V)', sketch: [RF22 + 'sketch-86.webp'] }),
-  ], { vim: STD_VIM, gallery: [RF22 + 'hero.png', RF22 + 'hero.png'], sketch: [RF22 + 'sketch-1.png', RF22 + 'sketch-2.png'] }),
+    mkVariant('RF 22/42', { hero: RF22 + 'hero.webp', heroClass: 'xl:left-[calc(var(--spacing)*308.7)] xl:top-[calc(var(--spacing)*168.7)] xl:w-[calc(var(--spacing)*618)] xl:h-[calc(var(--spacing)*601.4)]', mobileHeroClass: 'left-[calc(var(--spacing)*65.9)] top-[calc(var(--spacing)*139)] w-[calc(var(--spacing)*368.6)] h-[calc(var(--spacing)*358.6)]', vim: [RF22 + 'g42-1.webp', RF22 + 'g42-2b.webp'], mvim: [RF22 + 'mg42-1.webp', RF22 + 'mg42-2b.webp'], mthumb: RF22 + 'mthumb-42.jpg', vimFull: [null, RF + 'back.webp'], thumb: STD_THUMB, voltage: '48 V / 72 V', power: '2.2 kW', torque: '9.5 Nm', peakSpeed: '5000 RPM', efficiency: '>92%', mass: '6.5 Kg', peakPower: '3.5 kW (48V) / 4 kW (72V)', peakTorque: '31.5 Nm (48V) / 36.5 Nm (72V)', cooling: 'Air Cooled', sensor: 'ENC (hall signals)' }),
+    mkVariant('RF 22/60', { hero: RF22 + 'hero.webp', heroClass: 'xl:left-[calc(var(--spacing)*308.7)] xl:top-[calc(var(--spacing)*168.7)] xl:w-[calc(var(--spacing)*618)] xl:h-[calc(var(--spacing)*601.4)]', mobileHeroClass: 'left-[calc(var(--spacing)*65.9)] top-[calc(var(--spacing)*139)] w-[calc(var(--spacing)*368.6)] h-[calc(var(--spacing)*358.6)]', vim: [RF22 + 'g60-1.webp', RF22 + 'g60-2b.webp'], mvim: [RF22 + 'mg60-1.webp', RF22 + 'mg60-2b.webp'], mthumb: RF22 + 'mthumb-60.jpg', vimFull: [null, RF + 'back.webp'], thumb: STD_THUMB, voltage: '48 V / 72 V', power: '2.2 kW', torque: '9.5 Nm', peakSpeed: '4000 RPM (48V) / 5000 RPM (72V)', peakTorque: '48 Nm (48V) / 54.5 Nm (72V)', efficiency: '>92%', mass: '7.7 Kg', peakPower: '4 kW', cooling: 'Air Cooled', sensor: 'ENC (hall signals)' }),
+    mkVariant('RF 22/86', { hero: RF22 + 'hero-86.webp', heroClass: 'xl:left-[calc(var(--spacing)*222.5)] xl:top-[calc(var(--spacing)*40.5)] xl:w-[calc(var(--spacing)*850)] xl:h-[calc(var(--spacing)*840)]', mobileHeroClass: 'left-[calc(var(--spacing)*28.7)] top-[calc(var(--spacing)*93.4)] w-[calc(var(--spacing)*446.3)] h-[calc(var(--spacing)*441)]', vim: [RF22 + 'g86-1.webp', RF22 + 'g86-2b.webp'], mvim: [RF22 + 'mg86-1.webp', RF22 + 'mg86-2b.webp'], mthumb: RF22 + 'mthumb-86.jpg', vimFull: [null, RF22 + 'back-86.webp'], thumb: RF22 + 'thumb-86.webp', voltage: '48 V / 72 V', power: '2.2 kW', torque: '9.5 Nm', peakSpeed: '5000 RPM', efficiency: '>93% (48V) / >94% (72V)', mass: '10.5 Kg', peakPower: '4 kW', cooling: 'Air Cooled', sensor: 'ENC (hall signals)', peakTorque: '44.5 Nm (48V) / 69 Nm (72V)', sketch: [RF22 + 'sketch-86.webp'] }),
+  ], { vim: STD_VIM, gallery: [RF22 + 'hero.webp', RF22 + 'hero.webp'], sketch: [RF22 + 'sketch-1.webp', RF22 + 'sketch-2.webp'] }),
   // RF 33 (Figma board 14378-3788): /60, /86, /90. Figma gives each variant its OWN render: /60 the
   // standard finned motor, /86 the finned-housing render (same "Final 1 2" art as RF 22/86), /90 the
   // squat cylinder (same "014455d6" art as RF 66). /60 & /86 share specs; /90 differs (6500 RPM, 13.6 Kg).
   rf33: mkDetail('rf33', 'Product/ RF Series/ RF 33', [
-    mkVariant('RF 33/60', { hero: RF33 + 'hero.png', heroClass: 'xl:left-[calc(var(--spacing)*308.7)] xl:top-[calc(var(--spacing)*168.7)] xl:w-[calc(var(--spacing)*618)] xl:h-[calc(var(--spacing)*601.4)]', mobileHeroClass: 'left-[calc(var(--spacing)*65.9)] top-[calc(var(--spacing)*139)] w-[calc(var(--spacing)*368.6)] h-[calc(var(--spacing)*358.6)]', vim: [RF33 + 'g60-1.png', RF33 + 'g60-2b.png'], mvim: [RF33 + 'mg60-1.png', RF33 + 'mg60-2b.png'], mthumb: RF33 + 'mthumb-60.jpg', vimFull: [null, RF + 'back.png'], thumb: STD_THUMB, voltage: '48 V / 72 V', power: '3.3 kW', torque: '10.5 Nm', peakSpeed: '5000 RPM', efficiency: '>93%', mass: '7.5 Kg', peakPower: '6 kW (48V) / 6.5 kW (72V)', peakTorque: '48 Nm (48V) / 54.5 Nm (72V)', cooling: 'Air Cooled', sensor: 'ENC (hall signals)' }),
-    mkVariant('RF 33/86', { hero: RF33 + 'hero-86.png', heroClass: 'xl:left-[calc(var(--spacing)*257.5)] xl:top-[calc(var(--spacing)*51.5)] xl:w-[calc(var(--spacing)*843)] xl:h-[calc(var(--spacing)*829)]', mobileHeroClass: 'left-[calc(var(--spacing)*34.7)] top-[calc(var(--spacing)*118.3)] w-[calc(var(--spacing)*410.5)] h-[calc(var(--spacing)*403.7)]', vim: [RF33 + 'g86-1.png', RF33 + 'g86-2b.png'], mvim: [RF33 + 'mg86-1.png', RF33 + 'mg86-2b.png'], mthumb: RF33 + 'mthumb-86.jpg', vimFull: [null, RF33 + 'back-86.png'], thumb: RF33 + 'thumb-86.png', voltage: '48 V / 72 V', power: '3.3 kW', torque: '10.5 Nm', peakSpeed: '5000 RPM', efficiency: '>94%', mass: '10.5 Kg', peakPower: '6 kW (48V) / 6.5 kW (72V)', peakTorque: '44.5 Nm (48V) / 69 Nm (72V)', cooling: 'Air Cooled', sensor: 'ENC (hall signals)', sketch: [RF33 + 'sketch-86.webp'] }),
-    mkVariant('RF 33/90', { hero: RF33 + 'hero-90.png', heroClass: 'xl:left-[calc(var(--spacing)*349.7)] xl:top-[calc(var(--spacing)*154)] xl:w-[calc(var(--spacing)*620.6)] xl:h-[calc(var(--spacing)*635.1)]', mobileHeroClass: 'left-[calc(var(--spacing)*65.4)] top-[calc(var(--spacing)*151.1)] w-[calc(var(--spacing)*318.9)] h-[calc(var(--spacing)*326.4)]', vim: [RF33 + 'g90-1.png', RF33 + 'g90-2b.png'], mvim: [RF33 + 'mg90-1.png', RF33 + 'mg90-2b.png'], mthumb: RF33 + 'mthumb-90.jpg', vimFull: [null, RF33 + 'back-90.png'], thumb: RF33 + 'thumb-90.png', voltage: '48 V / 72 V', power: '3.3 kW', torque: '10.5 Nm', peakSpeed: '6500 RPM', efficiency: '>93%', mass: '13.6 Kg', peakPower: '6 kW', peakTorque: '60 Nm (48V) / 75 Nm (72V)', sensor: 'ENC (hall signals)', sketch: [RF33 + 'sketch-90.webp'] }),
-  ], { vim: STD_VIM, gallery: [RF33 + 'hero.png', RF33 + 'hero.png'], sketch: [RF33 + 'sketch-1.png', RF33 + 'sketch-2.png'] }),
+    mkVariant('RF 33/60', { hero: RF33 + 'hero.webp', heroClass: 'xl:left-[calc(var(--spacing)*308.7)] xl:top-[calc(var(--spacing)*168.7)] xl:w-[calc(var(--spacing)*618)] xl:h-[calc(var(--spacing)*601.4)]', mobileHeroClass: 'left-[calc(var(--spacing)*65.9)] top-[calc(var(--spacing)*139)] w-[calc(var(--spacing)*368.6)] h-[calc(var(--spacing)*358.6)]', vim: [RF33 + 'g60-1.webp', RF33 + 'g60-2b.webp'], mvim: [RF33 + 'mg60-1.webp', RF33 + 'mg60-2b.webp'], mthumb: RF33 + 'mthumb-60.jpg', vimFull: [null, RF + 'back.webp'], thumb: STD_THUMB, voltage: '48 V / 72 V', power: '3.3 kW', torque: '10.5 Nm', peakSpeed: '5000 RPM', efficiency: '>93%', mass: '7.5 Kg', peakPower: '6 kW (48V) / 6.5 kW (72V)', peakTorque: '48 Nm (48V) / 54.5 Nm (72V)', cooling: 'Air Cooled', sensor: 'ENC (hall signals)' }),
+    mkVariant('RF 33/86', { hero: RF33 + 'hero-86.webp', heroClass: 'xl:left-[calc(var(--spacing)*257.5)] xl:top-[calc(var(--spacing)*51.5)] xl:w-[calc(var(--spacing)*843)] xl:h-[calc(var(--spacing)*829)]', mobileHeroClass: 'left-[calc(var(--spacing)*34.7)] top-[calc(var(--spacing)*118.3)] w-[calc(var(--spacing)*410.5)] h-[calc(var(--spacing)*403.7)]', vim: [RF33 + 'g86-1.webp', RF33 + 'g86-2b.webp'], mvim: [RF33 + 'mg86-1.webp', RF33 + 'mg86-2b.webp'], mthumb: RF33 + 'mthumb-86.jpg', vimFull: [null, RF33 + 'back-86.webp'], thumb: RF33 + 'thumb-86.webp', voltage: '48 V / 72 V', power: '3.3 kW', torque: '10.5 Nm', peakSpeed: '5000 RPM', efficiency: '>94%', mass: '10.5 Kg', peakPower: '6 kW (48V) / 6.5 kW (72V)', peakTorque: '44.5 Nm (48V) / 69 Nm (72V)', cooling: 'Air Cooled', sensor: 'ENC (hall signals)', sketch: [RF33 + 'sketch-86.webp'] }),
+    mkVariant('RF 33/90', { hero: RF33 + 'hero-90.webp', heroClass: 'xl:left-[calc(var(--spacing)*349.7)] xl:top-[calc(var(--spacing)*154)] xl:w-[calc(var(--spacing)*620.6)] xl:h-[calc(var(--spacing)*635.1)]', mobileHeroClass: 'left-[calc(var(--spacing)*65.4)] top-[calc(var(--spacing)*151.1)] w-[calc(var(--spacing)*318.9)] h-[calc(var(--spacing)*326.4)]', vim: [RF33 + 'g90-1.webp', RF33 + 'g90-2b.webp'], mvim: [RF33 + 'mg90-1.webp', RF33 + 'mg90-2b.webp'], mthumb: RF33 + 'mthumb-90.jpg', vimFull: [null, RF33 + 'back-90.webp'], thumb: RF33 + 'thumb-90.webp', voltage: '48 V / 72 V', power: '3.3 kW', torque: '10.5 Nm', peakSpeed: '6500 RPM', efficiency: '>93%', mass: '13.6 Kg', peakPower: '6 kW', peakTorque: '60 Nm (48V) / 75 Nm (72V)', sensor: 'ENC (hall signals)', sketch: [RF33 + 'sketch-90.webp'] }),
+  ], { vim: STD_VIM, gallery: [RF33 + 'hero.webp', RF33 + 'hero.webp'], sketch: [RF33 + 'sketch-1.webp', RF33 + 'sketch-2.webp'] }),
   // RF 55 (Figma board 14389-4682): single variant /86 — but the artboard KEEPS the Choose-The-Variant
   // panel (one row) and bottom-left gallery, unlike AF 58 / PT-500. showPanel forces that RF-series layout.
   // Hero reuses clean RF15 render; own sketch.
   rf55: mkDetail('rf55', 'Product/ RF Series/ RF 55', [
-    mkVariant('RF 55/86', { hero: RF55 + 'hero-t.png', thumb: RF55 + 'thumb.png', vim: [RF55 + 'g-1.png', RF55 + 'g-2b.png'], mvim: [RF55 + 'mg-1.png', RF55 + 'mg-2b.png'], vimFull: [null, RF55 + 'back.png'], applications: APPS6_RF55, voltage: '48 V / 72 V', power: '5.5 kW', torque: '17.5 Nm', peakSpeed: '5000 RPM', efficiency: '>94%', mass: '10.5 Kg', peakPower: '8.5 kW (48V) / 10.5 kW (72V)', peakTorque: '44.5 Nm (48V) / 69 Nm (72V)', cooling: 'Air Cooled', sensor: 'ENC (hall signals)' }),
-  ], { showPanel: true, vim: [RF55 + 'vim-1.png', RF55 + 'vim-2.png'], gallery: [RF55 + 'hero-t.png', RF55 + 'hero-t.png'], sketch: [RF55 + 'sketch.png'], heroClass: 'xl:top-98 xl:left-260 xl:h-770 xl:w-778' }),
+    mkVariant('RF 55/86', { hero: RF55 + 'hero-t.webp', thumb: RF55 + 'thumb.webp', vim: [RF55 + 'g-1.webp', RF55 + 'g-2b.webp'], mvim: [RF55 + 'mg-1.webp', RF55 + 'mg-2b.webp'], vimFull: [null, RF55 + 'back.webp'], applications: APPS6_RF55, voltage: '48 V / 72 V', power: '5.5 kW', torque: '17.5 Nm', peakSpeed: '5000 RPM', efficiency: '>94%', mass: '10.5 Kg', peakPower: '8.5 kW (48V) / 10.5 kW (72V)', peakTorque: '44.5 Nm (48V) / 69 Nm (72V)', cooling: 'Air Cooled', sensor: 'ENC (hall signals)' }),
+  ], { showPanel: true, vim: [RF55 + 'vim-1.webp', RF55 + 'vim-2.webp'], gallery: [RF55 + 'hero-t.webp', RF55 + 'hero-t.webp'], sketch: [RF55 + 'sketch.webp'], heroClass: 'xl:top-98 xl:left-260 xl:h-770 xl:w-778' }),
   // RF 66 (Figma board 14393-7232): /70 and /90 — distinct real specs. RF 66 has its OWN render (the
   // squat finned cylinder, Figma "014455d6" node 14393:6358, exported transparent) shared by both
   // variants. Apps are the six-item RF 55/66 list. /90 uses its own sketch node (14393:6490).
   rf66: mkDetail('rf66', 'Product/ RF Series/ RF 66', [
-    mkVariant('RF 66/70', { hero: RF66 + 'hero.png', thumb: RF66 + 'thumb.png', sketch: [RF66 + 'sketch-70.webp'], applications: APPS6, voltage: '48 V / 72 V', power: '6.5 kW', peakPower: '12.5 kW', torque: '14 Nm', peakTorque: '60 Nm (48V) / 75 Nm (72V)', peakSpeed: '6500 RPM', efficiency: '>92% (48V) / >93% (72V)', insulation: 'F Class', sensor: 'ENC (hall signals)', mass: '13.6 Kg' }),
-    mkVariant('RF 66/90', { hero: RF66 + 'hero.png', thumb: RF66 + 'thumb.png', sketch: [RF66 + 'sketch-90.png'], applications: APPS6, voltage: '48 V / 72 V', power: '7 kW', peakPower: '14 kW', torque: '16 Nm', peakTorque: '80 Nm (48V) / 85 Nm (72V)', peakSpeed: '6500 RPM', efficiency: '>93% (48V) / >94% (72V)', insulation: 'F Class', sensor: 'ENC (hall signals)', mass: '14.5 Kg' }),
-  ], { vim: [RF66 + 'vim-1.png', RF66 + 'vim-2.png'], gallery: [RF66 + 'hero.png', RF66 + 'hero.png'], sketch: [RF66 + 'sketch.png'], heroClass: 'xl:top-205 xl:left-302 xl:h-579 xl:w-564' }),
+    mkVariant('RF 66/70', { hero: RF66 + 'hero.webp', thumb: RF66 + 'thumb.webp', sketch: [RF66 + 'sketch-70.webp'], applications: APPS6, voltage: '48 V / 72 V', power: '6.5 kW', peakPower: '12.5 kW', torque: '14 Nm', peakTorque: '60 Nm (48V) / 75 Nm (72V)', peakSpeed: '6500 RPM', efficiency: '>92% (48V) / >93% (72V)', insulation: 'F Class', sensor: 'ENC (hall signals)', mass: '13.6 Kg' }),
+    mkVariant('RF 66/90', { hero: RF66 + 'hero.webp', thumb: RF66 + 'thumb.webp', sketch: [RF66 + 'sketch-90.webp'], applications: APPS6, voltage: '48 V / 72 V', power: '7 kW', peakPower: '14 kW', torque: '16 Nm', peakTorque: '80 Nm (48V) / 85 Nm (72V)', peakSpeed: '6500 RPM', efficiency: '>93% (48V) / >94% (72V)', insulation: 'F Class', sensor: 'ENC (hall signals)', mass: '14.5 Kg' }),
+  ], { vim: [RF66 + 'vim-1.webp', RF66 + 'vim-2.webp'], gallery: [RF66 + 'hero.webp', RF66 + 'hero.webp'], sketch: [RF66 + 'sketch.webp'], heroClass: 'xl:top-205 xl:left-302 xl:h-579 xl:w-564' }),
   // Antarix AF 58 axial-flux motor (Figma node 14394-2056). Hero Torque box shows PEAK (60 Nm); the
   // technical table shows Rated Torque (25 Nm). Single-variant, so no Choose-Variant panel.
   af58: mkDetail('af58', 'Product/ AF Series/ AF 58', [
     mkVariant('AF 58/40', {
-      displayName: 'AF 58', subtitle: 'A motor with Peak Torque of 60 Nm', hero: AF + 'hero.png', vim: [AF + 'g-1.png', AF + 'g-2b.png'], mvim: [AF + 'mg-1.png', AF + 'mg-2b.png'], vimFull: [null, AF + 'back.png'], motorType: 'Axial Flux PMSM',
+      displayName: 'AF 58', subtitle: 'A motor with Peak Torque of 60 Nm', hero: AF + 'hero.webp', vim: [AF + 'g-1.webp', AF + 'g-2b.webp'], mvim: [AF + 'mg-1.webp', AF + 'mg-2b.webp'], vimFull: [null, AF + 'back.webp'], motorType: 'Axial Flux PMSM',
       voltage: '72 V', power: '5.8 kW', torque: '25 Nm', boxTorque: '60 Nm', peakPower: '10.5 kW', peakTorque: '60 Nm',
       peakSpeed: '4400 RPM', efficiency: '94%', cooling: 'Forced Air cooled', insulation: '20 Ohm', mass: '11 Kg',
       applications: [
-        { label: 'High Performance 2W', image: AFA('highperf-2w.png') },
-        { label: 'Performance 3W', image: AFA('performance-3w.png') },
-        { label: 'Specialty EV Application', image: AFA('specialty-ev.png') },
+        { label: 'High Performance 2W', image: AFA('highperf-2w.webp') },
+        { label: 'Performance 3W', image: AFA('performance-3w.webp') },
+        { label: 'Specialty EV Application', image: AFA('specialty-ev.webp') },
       ],
       features: ['Advanced cooling channels for better thermal performance', 'Compact 3.4 Litre packaging', 'High Efficiency > 91%'],
     }),
-  ], { gallery: [AF + 'vim-1.png', AF + 'vim-2.png'], sketch: [AF + 'sketch.png'], heroClass: 'xl:top-166 xl:left-655 xl:h-699 xl:w-862' }),
+  ], { gallery: [AF + 'vim-1.webp', AF + 'vim-2.webp'], sketch: [AF + 'sketch.webp'], heroClass: 'xl:top-166 xl:left-655 xl:h-699 xl:w-862' }),
   // PT-500 power-tool motor (Figma node 14394-3023). Real spec sheet: 18 V, 0.05 kW, 0.32 Nm, 17500 RPM.
   // NOTE (flagged): the Figma technical table labels the last two rows "Efficiency = 0.5 kW" and
   // "Mass = 0.5 Nm" — the units are mismatched (efficiency isn't kW, mass isn't Nm). Rendered exactly as
   // designed; Tushar to confirm the real efficiency % and mass. Single-variant, so no Choose-Variant panel.
   pt500: mkDetail('pt500', 'Product/ PT Series/ PT 500', [
     mkVariant('PT 500/00', {
-      displayName: 'PT-500', subtitle: 'A motor for industrial applications', hero: PT + 'hero.png', vim: [PT + 'g-1.png', PT + 'g-2b.png'], mvim: [PT + 'mg-1.png', PT + 'mg-2b.png'], vimFull: [null, PT + 'back.png'], motorType: 'Power Tool BLDC',
+      displayName: 'PT-500', subtitle: 'A motor for industrial applications', hero: PT + 'hero.webp', vim: [PT + 'g-1.webp', PT + 'g-2b.webp'], mvim: [PT + 'mg-1.webp', PT + 'mg-2b.webp'], vimFull: [null, PT + 'back.webp'], motorType: 'Power Tool BLDC',
       voltage: '18 V', power: '0.05 kW', torque: '0.32 Nm', peakPower: '0.5 kW', peakTorque: '0.5 Nm',
       peakSpeed: '17500 RPM', efficiency: '0.5 kW', cooling: 'Forced Air Cooled', insulation: 'F Class', mass: '0.5 Nm',
       hideSpec: ['Peak Efficiency', 'IP rating', 'Communication mode', 'Mass'],
       // The phone artboard (14394-3492) labels the last two rows correctly for their units.
       mobileTableLabels: { 4: 'Peak Power', 5: 'Peak Torque' },
       applications: [
-        { label: 'Grinder', image: PTA('grinder.png') },
-        { label: 'Electric Drill', image: PTA('drill.png') },
-        { label: 'Other Industrial Tools', image: PTA('other-tools.png') },
+        { label: 'Grinder', image: PTA('grinder.webp') },
+        { label: 'Electric Drill', image: PTA('drill.webp') },
+        { label: 'Other Industrial Tools', image: PTA('other-tools.webp') },
       ],
     }),
   ], {
-    vim: [PT + 'vim-1.png', PT + 'vim-2.png'],
-    gallery: [PT + 'hero-t.png', PT + 'hero-t.png'],
-    sketch: [PT + 'sketch.png'],
+    vim: [PT + 'vim-1.webp', PT + 'vim-2.webp'],
+    gallery: [PT + 'hero-t.webp', PT + 'hero-t.webp'],
+    sketch: [PT + 'sketch.webp'],
     heroClass: 'xl:top-149 xl:left-806 xl:h-684 xl:w-684',
     // Phone artboard 14394-3492: bigger render, section 50px shorter, shorter sketch and applications box.
     mobile: { hero: '-top-21 -left-33 h-352 w-433', heroPad: 'pb-25', sketch: 'h-167', apps: 'min-h-0', techPad: 'pb-60' },

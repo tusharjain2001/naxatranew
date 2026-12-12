@@ -2,7 +2,7 @@ import Button from '../../components/ui/Button'
 
 // Products landing hero (node 14051-1428): near-black stage, a large motor render bleeding off the right,
 // title + subtitle at the left, and two CTAs. Desktop is placed to the 1920 artboard; mobile stacks.
-const heroMotor = '/assets/products/listing/hero-motor.png'
+const heroMotor = '/assets/products/listing/hero-motor.webp'
 
 export default function ProductsHero() {
   return (

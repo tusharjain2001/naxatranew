@@ -16,7 +16,7 @@ export default {
     textTop: 'xl:top-82',
     subtitle: ['Advanced electric powertrain technology engineered for EV Autos, Loader and Tricycle.'],
     subtitleClass: 'normal-case xl:w-450',
-    image: a('hero.png'),
+    image: a('hero.webp'),
     // One 1920×880 picture for the desktop hero.
     desktopImage: a('hero-desktop.webp'),
     imageClass: 'xl:object-bottom',
@@ -40,10 +40,10 @@ export default {
     // The phone artboard leaves 48px between the heading and the cards.
     layout: { flow: true, mobileGap: 'gap-48' },
     cards: [
-      { src: a('challenge-1.png'), quote: 'Our motor overheats on long shifts' },
-      { src: a('challenge-2.png'), quote: 'We need more efficiency range without adding battery' },
-      { src: a('challenge-3-v2.png'), quote: 'We need to hit subsidy localization thresholds' },
-      { src: a('challenge-4.png'), quote: 'Waiting on overseas shipments was slowing down our entire production.' },
+      { src: a('challenge-1.webp'), quote: 'Our motor overheats on long shifts' },
+      { src: a('challenge-2.webp'), quote: 'We need more efficiency range without adding battery' },
+      { src: a('challenge-3-v2.webp'), quote: 'We need to hit subsidy localization thresholds' },
+      { src: a('challenge-4.webp'), quote: 'Waiting on overseas shipments was slowing down our entire production.' },
     ],
   },
 
@@ -55,19 +55,19 @@ export default {
     // …and lists the long supply lines one per row, without dividers.
     mobileStackedSupplies: true,
     items: [
-      { label: 'L5 Passenger', tile: a('tile-1.png'), panel: a('panel-erickshaw.png'), parts: ['Traction Motor, Controller & Axle'], text: 'Built for high-density urban transit, a traction motor, controller, and axle engineered for frequent stop-start driving, passenger comfort, and long daily duty cycles.', supplies: ['Traction - Motor, Controller & Axle (30/32inch)'] },
+      { label: 'L5 Passenger', tile: a('tile-1.webp'), panel: a('panel-erickshaw.webp'), parts: ['Traction Motor, Controller & Axle'], text: 'Built for high-density urban transit, a traction motor, controller, and axle engineered for frequent stop-start driving, passenger comfort, and long daily duty cycles.', supplies: ['Traction - Motor, Controller & Axle (30/32inch)'] },
       {
         label: '3W Passenger',
         mobileLabel: '3W passenger',
-        tile: a('tile-2.png'),
-        panel: a('panel-passenger.png'),
+        tile: a('tile-2.webp'),
+        panel: a('panel-passenger.webp'),
         mobilePanel: a('m/panel-passenger.jpg'),
         parts: ['Independent Axle', 'Traction Motor & Controller', 'Rigid Axle'],
         text: 'Built for reliable passenger and cargo mobility. We supply traction motors, controllers, and gearboxes in both independent and rigid axle configurations, engineered for stable, load-ready performance.',
         supplies: ['Traction - Motor, Controller, Gearbox & Independent Axle', 'Traction - Motor, Controller & Rigid Axle'],
       },
-      { label: 'Loader Cargo', mobileLabel: 'Loader cargo', tile: a('tile-3.png'), panel: a('panel-cargo.png'), parts: ['Traction Motor, Controller & Rigid Axle'], text: 'Engineered for heavy-duty goods transport. A traction motor, controller, and rigid axle built to handle sustained load carrying, frequent starts, and rough last-mile routes.', supplies: ['Traction - Motor, Controller & Rigid Axle'] },
-      { label: 'Tricycle', tile: a('tile-4.png'), panel: a('panel-tricycle.png'), parts: ['Traction Motor, Controller & Rigid Axle'], text: 'Compact and dependable for everyday mobility. A traction motor, controller, and rigid axle designed for stable, efficient rides across short-to-medium distances.', supplies: ['Traction - Motor, Controller & Rigid Axle'] },
+      { label: 'Loader Cargo', mobileLabel: 'Loader cargo', tile: a('tile-3.webp'), panel: a('panel-cargo.webp'), parts: ['Traction Motor, Controller & Rigid Axle'], text: 'Engineered for heavy-duty goods transport. A traction motor, controller, and rigid axle built to handle sustained load carrying, frequent starts, and rough last-mile routes.', supplies: ['Traction - Motor, Controller & Rigid Axle'] },
+      { label: 'Tricycle', tile: a('tile-4.webp'), panel: a('panel-tricycle.webp'), parts: ['Traction Motor, Controller & Rigid Axle'], text: 'Compact and dependable for everyday mobility. A traction motor, controller, and rigid axle designed for stable, efficient rides across short-to-medium distances.', supplies: ['Traction - Motor, Controller & Rigid Axle'] },
     ],
   },
 
@@ -87,7 +87,7 @@ export default {
   },
 
   cta: {
-    image: a('cta.png'),
+    image: a('cta.webp'),
     // The desktop axle hangs 64px left of and 67.6px below the usual 500×320 render slot. The phone shows the
     // Cleaning page's motor, controller and gearbox render instead, in the usual 326×209 slot.
     imageClass: 'h-209 w-[calc(var(--spacing)*326.18)] xl:-mb-[calc(var(--spacing)*67.628)] xl:-ml-64 xl:h-388 xl:w-564',

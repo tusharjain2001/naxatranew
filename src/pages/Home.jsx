@@ -20,7 +20,7 @@ export default function Home() {
       <DifferentApplication
         content={engineerBanner}
         href={engineerBanner.href}
-        image="/assets/industry/shared/cta.png"
+        image="/assets/industry/shared/cta.webp"
         mobileImage="/assets/industry/cleaning/m/cta.jpg"
         mobileButton="cta"
         mobileBottom="pb-0"

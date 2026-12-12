@@ -60,8 +60,8 @@ export const values = {
 export const goal = {
   title: 'Our goal is to build smarter motors for a cleaner future.',
   text: ['The future of mobility needs better motors.', 'We’re here to build them.'],
-  image: a('goal.png'),
-  mobileImage: a('m-goal.png'),
+  image: a('goal.webp'),
+  mobileImage: a('m-goal.webp'),
 }
 
 export const founders = {
@@ -69,9 +69,9 @@ export const founders = {
   subtitle: 'Meet the minds behind Naxatra',
   // LinkedIn profiles from the previous site (AboutTeamSection.jsx).
   people: [
-    { name: 'Abhilash Maurya', role: 'Co-founder & CEO', image: a('founder-abhilash.png'), fit: 'object-fill', linkedin: 'https://www.linkedin.com/in/abhilashmaurya/' },
-    { name: 'Piyush Verma', role: 'Co-founder & CTO', image: a('founder-piyush.png'), fit: 'object-cover', linkedin: 'https://www.linkedin.com/in/piyushverma2920/' },
-    { name: 'Arnav Biswas', role: 'Co-founder & COO', image: a('founder-arnav.png'), fit: 'object-cover object-top', linkedin: 'https://www.linkedin.com/in/arnav-biswas-26a4801b7/' },
+    { name: 'Abhilash Maurya', role: 'Co-founder & CEO', image: a('founder-abhilash.webp'), fit: 'object-fill', linkedin: 'https://www.linkedin.com/in/abhilashmaurya/' },
+    { name: 'Piyush Verma', role: 'Co-founder & CTO', image: a('founder-piyush.webp'), fit: 'object-cover', linkedin: 'https://www.linkedin.com/in/piyushverma2920/' },
+    { name: 'Arnav Biswas', role: 'Co-founder & COO', image: a('founder-arnav.webp'), fit: 'object-cover object-top', linkedin: 'https://www.linkedin.com/in/arnav-biswas-26a4801b7/' },
   ],
 }
 
@@ -121,25 +121,25 @@ export const recognition = {
 export const vision = {
   title: 'A vision for tomorrow',
   text: 'Founded in 2021 by Abhilash Maurya, Arnav Biswas, and Piyush Verma, Naxatra Labs develops advanced axial and radial flux motors for mobility, agriculture, aerospace and industrial applications. From Ahmedabad, we build lightweight, power-dense solutions for vehicles and industries.',
-  image: a('vision.png'),
-  mobileImage: a('m-vision.png'),
+  image: a('vision.webp'),
+  mobileImage: a('m-vision.webp'),
 }
 
 export const investors = {
   title: 'Our Investors',
-  lead: { name: 'Rainmatter by Zerodha', src: a('logo-rainmatter.png') },
+  lead: { name: 'Rainmatter by Zerodha', src: a('logo-rainmatter.webp') },
   // Logos are cropped out of larger exports: `box` is the logo frame in design px, `crop` places the image inside it in %.
   partners: [
     {
       name: 'GVFL',
-      src: a('logo-gvfl.png'),
+      src: a('logo-gvfl.webp'),
       box: { t: 21, w: 198, h: 107 },
       crop: { w: 109.61, h: 204.23, l: -9.63, t: -52.24 },
       mobile: { dx: 15.3, w: 73.972, h: 43.489, crop: { w: 119.25, h: 204.23, l: -10.48, t: -52.24 } },
     },
     {
       name: 'Giraffe Studios',
-      src: a('logo-giraffe.png'),
+      src: a('logo-giraffe.webp'),
       box: { t: 16, w: 179, h: 117 },
       crop: { w: 178.51, h: 165.72, l: -41.64, t: -33.4 },
       mobile: { dx: 15.35, w: 68.564, h: 48.915, crop: { w: 194.83, h: 165.72, l: -45.45, t: -33.4 } },
@@ -148,14 +148,14 @@ export const investors = {
   // LinkedIn profiles from the previous site (AboutInvestorsSection.jsx). The client asked for no LinkedIn badge
   // on the top row, so those five carry no profile.
   people: [
-    { name: 'Mohit Tandon', role: 'Founder Delhivery', image: a('investor-mohit.png') },
-    { name: 'Himanshu Aggarwal', role: 'Founder Aspiring Minds', image: a('investor-himanshu.png') },
-    { name: 'Vijay Shekhar Sharma', role: 'Founder Paytm', image: a('investor-vijay.png') },
-    { name: 'Aloke Bajpai', role: 'Co-founder Ixigo', image: a('investor-aloke.png') },
-    { name: 'Rajnish Kumar', role: 'Co-founder Ixigo', image: a('investor-rajnish.png') },
-    { name: 'Narayan', role: 'Ather', image: a('investor-narayan-v2.png'), linkedin: 'https://www.linkedin.com/in/narayan-g-v-7ba86543/' },
-    { name: 'Sunil Kalra', role: 'Angel Investor', image: a('investor-sunil-v2.png'), linkedin: 'https://www.linkedin.com/in/sunilkalranewdelhi/' },
-    { name: 'Anupam Jalote', role: 'GMDC Official - Strategic Partner', image: a('investor-anupam.png'), linkedin: 'https://www.linkedin.com/in/anupamjalote/' },
-    { name: 'Soumitra Sharma', role: 'Operators Studio', image: a('investor-soumitra.png'), linkedin: 'https://www.linkedin.com/in/soumitrasharma5/' },
+    { name: 'Mohit Tandon', role: 'Founder Delhivery', image: a('investor-mohit.webp') },
+    { name: 'Himanshu Aggarwal', role: 'Founder Aspiring Minds', image: a('investor-himanshu.webp') },
+    { name: 'Vijay Shekhar Sharma', role: 'Founder Paytm', image: a('investor-vijay.webp') },
+    { name: 'Aloke Bajpai', role: 'Co-founder Ixigo', image: a('investor-aloke.webp') },
+    { name: 'Rajnish Kumar', role: 'Co-founder Ixigo', image: a('investor-rajnish.webp') },
+    { name: 'Narayan', role: 'Ather', image: a('investor-narayan-v2.webp'), linkedin: 'https://www.linkedin.com/in/narayan-g-v-7ba86543/' },
+    { name: 'Sunil Kalra', role: 'Angel Investor', image: a('investor-sunil-v2.webp'), linkedin: 'https://www.linkedin.com/in/sunilkalranewdelhi/' },
+    { name: 'Anupam Jalote', role: 'GMDC Official - Strategic Partner', image: a('investor-anupam.webp'), linkedin: 'https://www.linkedin.com/in/anupamjalote/' },
+    { name: 'Soumitra Sharma', role: 'Operators Studio', image: a('investor-soumitra.webp'), linkedin: 'https://www.linkedin.com/in/soumitrasharma5/' },
   ],
 }

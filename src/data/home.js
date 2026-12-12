@@ -234,13 +234,13 @@ export const products = [
     descTop: 110.12,
     descWidth: 355.965,
     image: {
-      src: a('product-rf.png'),
+      src: a('product-rf.webp'),
       box: { l: -29.17, t: 134.8, w: 471.321, h: 327.857 },
       inner: { w: 430.924, h: 247.727, rotate: -168.62 },
       crop: { w: 102.94, h: 100.73, l: 0.7, t: 0.34 },
     },
     mobile: {
-      src: a('product-rf.png'),
+      src: a('product-rf.webp'),
       box: { l: 151, t: -31, w: 234.592, h: 209.344 },
       inner: { w: 204.612, h: 172.372, rotate: -168.62 },
       crop: { w: 102.94, h: 68.73, l: 0.7, t: 12.77 },
@@ -254,13 +254,13 @@ export const products = [
     descTop: 113.67,
     descWidth: 293.896,
     image: {
-      src: a('product-af58.png'),
+      src: a('product-af58.webp'),
       box: { l: -44.86, t: 66.37, w: 475.579, h: 479.315 },
       inner: { w: 373.07, h: 302.6, rotate: 47.15 },
       fit: 'object-cover',
     },
     mobile: {
-      src: a('m/product-af.png'),
+      src: a('m/product-af.webp'),
       box: { l: 176, t: -18, w: 191.413, h: 192.727 },
       inner: { w: 148.301, h: 123.519, rotate: 47.15 },
       fit: 'object-fill',
@@ -275,13 +275,13 @@ export const products = [
     descTop: 111.43,
     descWidth: 247.53,
     image: {
-      src: a('product-pt500.png'),
+      src: a('product-pt500.webp'),
       box: { l: -32.03, t: 93.67, w: 488.95, h: 511.189 },
       inner: { w: 396.45, h: 335.7, rotate: 60 },
       fit: 'object-fill',
     },
     mobile: {
-      src: a('m/product-pt500.png'),
+      src: a('m/product-pt500.webp'),
       box: { l: 165.86, t: -13.58, w: 207.543, h: 206.369 },
       inner: { w: 140.595, h: 152.767, rotate: 48.91 },
       fit: 'object-fill',

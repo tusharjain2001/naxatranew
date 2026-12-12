@@ -16,7 +16,7 @@ export default {
     textTop: 'xl:top-107',
     subtitle: ['Advanced electric powertrain technology engineered for scooters, motorcycles, passenger mobility, and cargo transport.'],
     subtitleClass: 'normal-case xl:w-452',
-    image: a('hero.png'),
+    image: a('hero.webp'),
     // One 1920×880 picture for the desktop hero.
     desktopImage: a('hero-desktop.webp'),
     alt: 'Electric motorcycles and scooters parked on a coastal highway',
@@ -28,10 +28,10 @@ export default {
     text: 'Precision-built motors and controllers designed for performance, efficiency, and reliability.',
     layout: { flow: true },
     cards: [
-      { src: a('challenge-1.png'), quote: 'Our motor overheats on long shifts' },
-      { src: a('challenge-2.png'), quote: 'We needed better motor efficiency to increase vehicle range.' },
-      { src: a('challenge-3-v2.png'), quote: 'We need to hit subsidy localization thresholds' },
-      { src: a('challenge-4.png'), quote: 'Waiting on overseas shipments was slowing down our entire production.' },
+      { src: a('challenge-1.webp'), quote: 'Our motor overheats on long shifts' },
+      { src: a('challenge-2.webp'), quote: 'We needed better motor efficiency to increase vehicle range.' },
+      { src: a('challenge-3-v2.webp'), quote: 'We need to hit subsidy localization thresholds' },
+      { src: a('challenge-4.webp'), quote: 'Waiting on overseas shipments was slowing down our entire production.' },
     ],
   },
 
@@ -39,9 +39,9 @@ export default {
     title: 'Which 2 Wheeler application are you building for?',
     defaultIndex: 1,
     items: [
-      { label: '2W Scooters', tile: a('tile-1.png'), panel: a('panel-scooter.png'), parts: ['RF series Motor & Controller'], text: 'Smooth, efficient traction for electric scooters, powered by our RF-series motor and controller for reliable everyday performance.', supplies: ['Traction - RF Series Motor & Controller'] },
-      { label: '2W Bikes', tile: a('tile-2.png'), panel: a('panel-bike.png'), mobilePanel: a('m/panel-bike.jpg'), parts: ['RF 22/55 series Motor & Controller'], text: 'High-performance traction for electric bikes- RF-series motor and controller, built for power, range, and reliability', supplies: ['Traction - RF 22/ RF 55 Motor & Controller'] },
-      { label: 'Moped', tile: a('tile-3.png'), panel: a('panel-moped.png'), parts: ['RF series Motor & Controller'], text: 'Dependable traction for electric mopeds, RF-series motor and controller, engineered for efficient, everyday commuting.', supplies: ['Traction - RF Series Motor & Controller'] },
+      { label: '2W Scooters', tile: a('tile-1.webp'), panel: a('panel-scooter.webp'), parts: ['RF series Motor & Controller'], text: 'Smooth, efficient traction for electric scooters, powered by our RF-series motor and controller for reliable everyday performance.', supplies: ['Traction - RF Series Motor & Controller'] },
+      { label: '2W Bikes', tile: a('tile-2.webp'), panel: a('panel-bike.webp'), mobilePanel: a('m/panel-bike.jpg'), parts: ['RF 22/55 series Motor & Controller'], text: 'High-performance traction for electric bikes- RF-series motor and controller, built for power, range, and reliability', supplies: ['Traction - RF 22/ RF 55 Motor & Controller'] },
+      { label: 'Moped', tile: a('tile-3.webp'), panel: a('panel-moped.webp'), parts: ['RF series Motor & Controller'], text: 'Dependable traction for electric mopeds, RF-series motor and controller, engineered for efficient, everyday commuting.', supplies: ['Traction - RF Series Motor & Controller'] },
     ],
   },
 
@@ -61,7 +61,7 @@ export default {
   },
 
   // The phone banner reuses the Cleaning page's motor, controller and gearbox render and its smaller button.
-  cta: { image: '/assets/industry/shared/cta.png', mobileImage: '/assets/industry/cleaning/m/cta.jpg', mobileButton: 'cta', mobileTop: 'pt-77', mobileBottom: 'pb-81' },
+  cta: { image: '/assets/industry/shared/cta.webp', mobileImage: '/assets/industry/cleaning/m/cta.jpg', mobileButton: 'cta', mobileTop: 'pt-77', mobileBottom: 'pb-81' },
 
   features: {
     title: ['Measurable outcomes of our motor & controller- optimised for electric mobility'],

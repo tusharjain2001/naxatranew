@@ -9,7 +9,7 @@ export const differentApplication = {
 
 export const process = {
   title: 'How we work with you',
-  image: s('work.png'),
+  image: s('work.webp'),
   steps: [
     { week: 'Week 00', title: 'Discovery', text: 'Application brief, duty cycle, voltage, mounting spec', icon: s('step-discovery.svg'), activeIcon: s('step-discovery-active.svg'), iconBox: 'size-24' },
     { week: 'Week 01', title: 'Proposal', text: 'Motor recommendation, datasheet, quote', icon: s('step-proposal.svg'), activeIcon: s('step-proposal-active.svg'), iconBox: 'h-24 w-18 -rotate-90' },

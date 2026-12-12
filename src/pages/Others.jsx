@@ -21,7 +21,7 @@ export default function Others() {
       <Emerging data={others.emerging} />
       <CustomerChallenges data={others.challenges} />
       <WhereElse data={others.whereElse} />
-      <DifferentApplication image="/assets/industry/shared/cta.png" mobileImage="/assets/industry/cleaning/m/cta.jpg" mobileButton="cta" />
+      <DifferentApplication image="/assets/industry/shared/cta.webp" mobileImage="/assets/industry/cleaning/m/cta.jpg" mobileButton="cta" />
       <RightFit data={others.rightFit} />
       <Process centered />
       <WhyUs data={others.whyUs} />

@@ -3,9 +3,9 @@ const a = (file) => `/assets/blogs/${file}`
 export const blogsHero = {
   title: 'Get the latest updates and innovations from Naxatra Labs',
   subtitle: 'Join and follow us on LinkedIn to stay ahead!',
-  background: a('hero-bg.png'),
+  background: a('hero-bg.webp'),
   // Cut-out of the riders and the auto-rickshaw, layered above the blue wash.
-  foreground: a('hero-front.png'),
+  foreground: a('hero-front.webp'),
   // Phone artboard: its own portrait crop with the photo's wash baked in.
   mobileImage: a('m-hero.webp'),
 }
@@ -25,7 +25,7 @@ export const articles = {
       date: '2026-05-11',
       category: 'blog',
       excerpt: 'Naxatra Labs raises $3M in a Pre-Series A round to accelerate motor and controller innovation for electric mobility.',
-      image: a('post-fundraise.png'),
+      image: a('post-fundraise.webp'),
       alt: 'Naxatra Labs raises $3M pre-Series A led by Rainmatter, with participation from angel investors',
       href: 'https://www.linkedin.com/posts/abhilashmaurya_were-thrilled-to-announce-that-naxatra-labs-share-7409155986005012482-OHGe?utm_source=social_share_send&utm_medium=ios_app&rcm=ACoAACNV4IgBez6-heMHV_IPrxSHlTlMR7CqRco&utm_campaign=copy_link',
     },
