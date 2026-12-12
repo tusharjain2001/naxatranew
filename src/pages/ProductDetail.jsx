@@ -25,12 +25,13 @@ export default function ProductDetail({ family }) {
   // Stable, so the modal's Escape listener isn't re-attached on every render.
   const closeDatasheet = useCallback(() => setDatasheetOpen(false), [])
 
-  usePageTitle(`${family.name} | Naxatra Labs`)
+  // Browser-tab and search-result title; `pageTitle` overrides the default for a family (wording from the client's SEO checklist).
+  usePageTitle(family.pageTitle ?? `${family.name} | Naxatra Labs`)
 
   return (
     <main className="flex flex-col">
       <DetailHero family={family} detail={detail} variant={variant} onSelectVariant={setVariantId} onOpenSpec={() => setSpecOpen(true)} />
-      <TechnicalSpecs variant={variant} sketch={variant.sketch ?? detail.sketch} mobile={detail.mobile} onRequestDatasheet={() => setDatasheetOpen(true)} />
+      <TechnicalSpecs name={family.name} variant={variant} sketch={variant.sketch ?? detail.sketch} mobile={detail.mobile} onRequestDatasheet={() => setDatasheetOpen(true)} />
       <BrowseOtherMotors currentSlug={family.slug} />
       <SpecForm applications={motorApplications} wide flowText title={['Need Help Finding', 'The Right Motor?']} text={['Our team can help you choose or', 'customise a solution for your application.']} />
       <SpecModal open={specOpen} onClose={() => setSpecOpen(false)} family={family} variant={variant} />

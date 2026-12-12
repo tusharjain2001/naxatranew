@@ -75,9 +75,24 @@ export const founders = {
   ],
 }
 
+// Alt text per photo, in file order (recognition-01 … -10). Describes the scene and any signage in the photo;
+// people are not named.
+const recognitionAlts = [
+  'Naxatra Labs showing its motors to visitors at the iCreate exhibition stand',
+  'Naxatra Labs presenting to a conference-room audience at a GUSEC session',
+  'Naxatra Labs team gathered for a puja at the office',
+  'Naxatra Labs team at its Made in India Drivetrains exhibition stand, with motors on display',
+  'Naxatra Labs team receiving a certificate at the iCreate EVangelise event',
+  'Group photo at the ACMA PwC Start-up Initiative conclave',
+  'Naxatra Labs demonstrating an electric hub motor on a test rig at an outdoor exhibition',
+  'Naxatra Labs production team on the motor assembly floor',
+  'Naxatra Labs on stage with founders at YourStory TechSparks Pitch Fest 2023',
+  'Naxatra Labs team performing a puja beside motor parts in the workshop',
+]
+
 const photo = (n) => {
   const id = String(n).padStart(2, '0')
-  return { src: a(`recognition-${id}-bw.webp`), colour: a(`recognition-${id}-c.webp`) }
+  return { src: a(`recognition-${id}-bw.webp`), colour: a(`recognition-${id}-c.webp`), alt: recognitionAlts[n - 1] }
 }
 
 export const recognition = {

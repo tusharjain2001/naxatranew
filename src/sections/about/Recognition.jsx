@@ -39,7 +39,7 @@ function Tile({ tile }) {
       className={`group relative overflow-hidden ${tile.mobileLast ? 'max-xl:order-last' : ''} ${tile.desktopOnly ? 'max-xl:hidden' : ''} ${tileRadius}`}
     >
       {/* Figma's black-and-white photo at rest; hovering fades in the colour one. */}
-      <img src={tile.src} alt="Naxatra Labs at an industry event" loading="lazy" className="absolute inset-0 size-full object-cover" />
+      <img src={tile.src} alt={tile.alt} loading="lazy" className="absolute inset-0 size-full object-cover" />
       <img
         src={tile.colour}
         alt=""

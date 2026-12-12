@@ -2,7 +2,7 @@ const a = (file) => `/assets/others/${file}`
 
 // "Other applications" page (Figma node 15421:59799), reached from the Industry menu's OTHERS tile.
 export default {
-  title: 'Other Applications | Naxatra Labs',
+  title: 'Electric Motors for Other Applications | Naxatra Labs',
 
   hero: {
     title: 'Every Other Machine That Moves',

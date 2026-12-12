@@ -5,7 +5,14 @@ const SPAN = { 2: 'col-span-2', 3: 'col-span-3' }
 
 // Technical Sketch (line drawings) + the spec table, the data-sheet CTA (opens the request form), then the "<variant> Motor
 // Applications" carousel. All of it swaps when the parent changes the selected variant.
-export default function TechnicalSpecs({ variant, sketch, mobile = {}, onRequestDatasheet }) {
+// Alt text for a sketch: the product's name, plus which view when there are two drawings.
+const sketchAlt = (name, src, i, count) => {
+  if (count < 2) return `${name} technical drawing`
+  const view = /front/.test(src) ? 'front view' : /side/.test(src) ? 'side view' : `view ${i + 1}`
+  return `${name} technical drawing, ${view}`
+}
+
+export default function TechnicalSpecs({ name, variant, sketch, mobile = {}, onRequestDatasheet }) {
   return (
     <section className="w-full bg-[#fafafa]">
       <div className={`mx-auto flex max-w-1920 flex-col gap-32 px-16 pt-60 xl:gap-46 xl:px-100 xl:py-100 ${mobile.techPad ?? 'pb-33'}`}>
@@ -14,8 +21,8 @@ export default function TechnicalSpecs({ variant, sketch, mobile = {}, onRequest
           <div className="flex flex-col gap-[calc(var(--spacing)*7.506)] border-[0.5px] border-black/25 bg-white p-12 xl:gap-24 xl:border xl:px-32 xl:py-24">
             <h2 className="text-16 leading-[calc(var(--spacing)*16.27)] tracking-[-0.02em] xl:text-40 xl:leading-[52px] xl:tracking-display">Technical Sketch</h2>
             <div className={`grid items-center ${mobile.sketch ?? 'h-188'} gap-8 opacity-75 xl:h-600 xl:w-1172 xl:opacity-100 ${sketch.length > 1 ? 'grid-cols-2' : 'grid-cols-1'}`}>
-              {sketch.map((src) => (
-                <img key={src} src={src} alt="Technical drawing" className="h-full w-full object-contain opacity-90" />
+              {sketch.map((src, i) => (
+                <img key={src} src={src} alt={sketchAlt(name, src, i, sketch.length)} className="h-full w-full object-contain opacity-90" />
               ))}
             </div>
           </div>
